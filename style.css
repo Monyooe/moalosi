@@ -1,0 +1,59 @@
+*{
+}
+
+body{
+	background:cyan;
+
+}
+
+nav {
+      background-color: #f2f2f2;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+    }
+
+    .logo {
+      font-size: 1.5em;
+      font-weight: bold;
+    }
+    
+
+
+    }
+
+    .hero {
+      height: 100px;
+      background:;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 1.5rem;
+      max-width: 600px;
+    }
+
+   
+
+    footer{
+    	margin: 270px;
+    	text-align: center;
+    }
+
+    form{
+    	border: 15px;
+    	margin: 0px;
+    }
